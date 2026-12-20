@@ -38,4 +38,4 @@ Simple Interest = (P × R × T) / 100
 5. Click Calculate.
 
 ## Author
-Student Project
+Student ProjectSimple Interest Calculator - Bug fix
